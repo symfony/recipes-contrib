@@ -1,0 +1,46 @@
+{
+    "manifests": {
+        "openreceive/symfony-bundle": {
+            "manifest": {
+                "bundles": {
+                    "OpenReceive\\Symfony\\OpenReceiveBundle": [
+                        "all"
+                    ]
+                },
+                "copy-from-recipe": {
+                    "config/": "%CONFIG_DIR%/"
+                },
+                "post-install-output": [
+                    "  * Run <comment>bin/console openreceive:install</comment> to write src/OpenReceive/Host.php",
+                    "    and the Doctrine migration for the payment tables.",
+                    "  * Put a receive-only wallet code in <comment>NWC_URI</comment> in .env.local.",
+                    "  * Read the documentation at <comment>https://openreceive.org/guides/quickstart-symfony</comment>"
+                ]
+            },
+            "files": {
+                "config/packages/openreceive.yaml": {
+                    "contents": [
+                        "openreceive:",
+                        "    # Your OpenReceive\\Host service: authorize, amountFor and onPaid.",
+                        "    # `bin/console openreceive:install` writes src/OpenReceive/Host.php.",
+                        "    # Every option: `bin/console config:dump-reference openreceive`.",
+                        "    host: App\\OpenReceive\\Host",
+                        ""
+                    ],
+                    "executable": false
+                },
+                "config/routes/openreceive.yaml": {
+                    "contents": [
+                        "# OpenReceive's routes, under openreceive.route_prefix.",
+                        "openreceive:",
+                        "    resource: .",
+                        "    type: openreceive",
+                        ""
+                    ],
+                    "executable": false
+                }
+            },
+            "ref": "366884035e3b1aee8748412708926d7da08ef49e"
+        }
+    }
+}
