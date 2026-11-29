@@ -2621,7 +2621,9 @@
         ],
         "wedrix/watchtower-bundle": [
             "1.0",
-            "2.0"
+            "2.0",
+            "3.0",
+            "4.0"
         ],
         "weglot/translate-bundle": [
             "0.6"

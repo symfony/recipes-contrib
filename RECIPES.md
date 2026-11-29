@@ -809,7 +809,7 @@ Additional recipes can be found on the [Main Recipes Repository](https://github.
 | [webinarium/symfony-lazysec](https://packagist.org/packages/webinarium/symfony-lazysec) | [2.3](../../../tree/main/webinarium/symfony-lazysec/2.3) |
 | [webowi/symfony-monitoring-bundle](https://packagist.org/packages/webowi/symfony-monitoring-bundle) | [0.1](../../../tree/main/webowi/symfony-monitoring-bundle/0.1) |
 | [webylum/puppeteer-server-client-bundle](https://packagist.org/packages/webylum/puppeteer-server-client-bundle) | [1.2](../../../tree/main/webylum/puppeteer-server-client-bundle/1.2) |
-| [wedrix/watchtower-bundle](https://packagist.org/packages/wedrix/watchtower-bundle) | [2.0](../../../tree/main/wedrix/watchtower-bundle/2.0) |
+| [wedrix/watchtower-bundle](https://packagist.org/packages/wedrix/watchtower-bundle) | [4.0](../../../tree/main/wedrix/watchtower-bundle/4.0) |
 | [weglot/translate-bundle](https://packagist.org/packages/weglot/translate-bundle) | [0.6](../../../tree/main/weglot/translate-bundle/0.6) |
 | [welcomattic/messenger-central](https://packagist.org/packages/welcomattic/messenger-central) | [0.1](../../../tree/main/welcomattic/messenger-central/0.1) |
 | [wemakecustom/doctrine-naming-strategy-bundle](https://packagist.org/packages/wemakecustom/doctrine-naming-strategy-bundle) | [1.0](../../../tree/main/wemakecustom/doctrine-naming-strategy-bundle/1.0) |
