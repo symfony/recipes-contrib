@@ -2534,6 +2534,12 @@
         "tlb/umami-bundle": [
             "0.1"
         ],
+        "tmonier/sylius-pack-ai-headless": [
+            "0.1"
+        ],
+        "tmonier/sylius-pack-compliance-tooling": [
+            "0.1"
+        ],
         "toiba/fullcalendar-bundle": [
             "6.2"
         ],

@@ -783,6 +783,8 @@ Additional recipes can be found on the [Main Recipes Repository](https://github.
 | [tito10047/iconcaptcha-bundle](https://packagist.org/packages/tito10047/iconcaptcha-bundle) | [0.1](../../../tree/main/tito10047/iconcaptcha-bundle/0.1) |
 | [tito10047/progressive-image-bundle](https://packagist.org/packages/tito10047/progressive-image-bundle) | [2.0](../../../tree/main/tito10047/progressive-image-bundle/2.0) |
 | [tlb/umami-bundle](https://packagist.org/packages/tlb/umami-bundle) | [0.1](../../../tree/main/tlb/umami-bundle/0.1) |
+| [tmonier/sylius-pack-ai-headless](https://packagist.org/packages/tmonier/sylius-pack-ai-headless) | [0.1](../../../tree/main/tmonier/sylius-pack-ai-headless/0.1) |
+| [tmonier/sylius-pack-compliance-tooling](https://packagist.org/packages/tmonier/sylius-pack-compliance-tooling) | [0.1](../../../tree/main/tmonier/sylius-pack-compliance-tooling/0.1) |
 | [toiba/fullcalendar-bundle](https://packagist.org/packages/toiba/fullcalendar-bundle) | [6.2](../../../tree/main/toiba/fullcalendar-bundle/6.2) |
 | [traceway/opentelemetry-symfony](https://packagist.org/packages/traceway/opentelemetry-symfony) | [2.1](../../../tree/main/traceway/opentelemetry-symfony/2.1) |
 | [treblle/treblle-symfony](https://packagist.org/packages/treblle/treblle-symfony) | [4.0](../../../tree/main/treblle/treblle-symfony/4.0) |
