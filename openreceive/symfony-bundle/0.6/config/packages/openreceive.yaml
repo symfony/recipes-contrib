@@ -1,0 +1,5 @@
+openreceive:
+    # Your OpenReceive\Host service: authorize, amountFor and onPaid.
+    # `bin/console openreceive:install` writes src/OpenReceive/Host.php.
+    # Every option: `bin/console config:dump-reference openreceive`.
+    host: App\OpenReceive\Host

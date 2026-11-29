@@ -1,0 +1,4 @@
+# OpenReceive's routes, under openreceive.route_prefix.
+openreceive:
+    resource: .
+    type: openreceive

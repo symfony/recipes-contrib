@@ -1,0 +1,4 @@
+  * Run <comment>bin/console openreceive:install</comment> to write src/OpenReceive/Host.php
+    and the Doctrine migration for the payment tables.
+  * Put a receive-only wallet code in <comment>NWC_URI</comment> in .env.local.
+  * Read the documentation at <comment>https://openreceive.org/guides/quickstart-symfony</comment>
