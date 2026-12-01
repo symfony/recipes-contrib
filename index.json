@@ -2622,6 +2622,9 @@
         "webowi/symfony-monitoring-bundle": [
             "0.1"
         ],
+        "websign-dev/sillbeam-core": [
+            "0.3"
+        ],
         "webylum/puppeteer-server-client-bundle": [
             "1.2"
         ],
