@@ -1,0 +1,14 @@
+{
+    "bundles": {
+        "Pereval\\Bundle\\PerevalBundle": [
+            "all"
+        ]
+    },
+    "copy-from-recipe": {
+        "config/": "%CONFIG_DIR%/"
+    },
+    "env": {
+        "PEREVAL_API_KEY": "",
+        "PEREVAL_WEBHOOK_SECRET": ""
+    }
+}

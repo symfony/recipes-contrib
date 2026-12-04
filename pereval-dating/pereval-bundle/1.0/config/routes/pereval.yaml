@@ -1,0 +1,3 @@
+pereval:
+    resource: '@PerevalBundle/Resources/routes.php'
+    type: php
