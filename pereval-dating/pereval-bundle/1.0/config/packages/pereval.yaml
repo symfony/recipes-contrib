@@ -1,0 +1,5 @@
+pereval:
+    api_key: '%env(PEREVAL_API_KEY)%'
+    webhooks:
+        enabled: true
+        secret: '%env(PEREVAL_WEBHOOK_SECRET)%'
