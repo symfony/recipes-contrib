@@ -1,14 +1,9 @@
-  <fg=blue;options=bold>Doctrine Doctor</> has been successfully installed!
+  * Doctrine Doctor is enabled in the <info>dev</> and <info>test</> environments
+    and works without any configuration: open the <comment>Doctrine Doctor</> panel
+    of the Symfony profiler.
 
-  Runtime analysis for Doctrine ORM - integrated into the Symfony Web Profiler.
+  * To tune an analyzer, create <comment>config/packages/doctrine_doctor.yaml</>
+    (under <info>when@dev</> / <info>when@test</>). List every option and its default with:
+    <comment>php bin/console config:dump-reference doctrine_doctor</>
 
-  <options=bold>Next steps:</>
-    1. Browse your application to trigger database queries
-    2. Open the Web Profiler and click the <comment>Doctrine Doctor</> panel
-
-  Customize analyzer thresholds in <comment>%CONFIG_DIR%/packages/doctrine_doctor.yaml</> (under <comment>when@dev</>)
-
-  Documentation: https://github.com/ahmed-bhs/doctrine-doctor
-
-  Happy debugging! 🚀
-
+  * Documentation: <comment>https://ahmed-bhs.github.io/doctrine-doctor/</>
