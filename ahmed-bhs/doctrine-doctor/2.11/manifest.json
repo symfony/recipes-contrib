@@ -1,0 +1,5 @@
+{
+    "bundles": {
+        "AhmedBhs\\DoctrineDoctor\\DoctrineDoctorBundle": ["dev", "test"]
+    }
+}

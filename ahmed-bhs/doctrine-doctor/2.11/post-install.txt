@@ -1,0 +1,9 @@
+  * Doctrine Doctor is enabled in the <info>dev</> and <info>test</> environments
+    and works without any configuration: open the <comment>Doctrine Doctor</> panel
+    of the Symfony profiler.
+
+  * To tune an analyzer, create <comment>config/packages/doctrine_doctor.yaml</>
+    (under <info>when@dev</> / <info>when@test</>). List every option and its default with:
+    <comment>php bin/console config:dump-reference doctrine_doctor</>
+
+  * Documentation: <comment>https://ahmed-bhs.github.io/doctrine-doctor/</>
