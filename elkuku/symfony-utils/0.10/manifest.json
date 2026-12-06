@@ -1,0 +1,13 @@
+{
+    "bundles": {
+        "Elkuku\\SymfonyUtils\\ElkukuSymfonyUtilsBundle": [
+            "all"
+        ]
+    },
+    "copy-from-package": {
+        "resources/bin/": "%BIN_DIR%/"
+    },
+    "copy-from-recipe": {
+        "config/": "%CONFIG_DIR%/"
+    }
+}
