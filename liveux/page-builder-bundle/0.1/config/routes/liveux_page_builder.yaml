@@ -1,0 +1,3 @@
+liveux_page_builder_studio:
+    resource: '@PageBuilderBundle/config/routes.php'
+    prefix: /admin/page-builder
