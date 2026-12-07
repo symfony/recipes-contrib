@@ -1,0 +1,10 @@
+liveux_page_builder:
+    ui_preset: default
+    max_slot_depth: 2
+    storage:
+        driver: json # json (zero-database) | doctrine_dbal | memory
+        json_dir: '%kernel.project_dir%/var/page-builder'
+    security:
+        editor_role: ROLE_ADMIN
+        raw_html_role: ROLE_SUPER_ADMIN
+        allow_raw_html: false
