@@ -1,0 +1,9 @@
+liveux_menu_builder:
+    skin: modern # modern | bootstrap5 | minimal
+    max_depth: 4
+    allow_menu_management: true
+    security:
+        editor_role: ROLE_ADMIN
+    storage:
+        driver: json # json (zero-database) | doctrine_dbal | memory
+        json_dir: '%kernel.project_dir%/var/menu-builder'

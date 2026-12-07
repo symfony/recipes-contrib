@@ -1,0 +1,3 @@
+liveux_menu_builder:
+    resource: '@MenuBuilderBundle/config/routes.php'
+    prefix: /_liveux/menu-builder

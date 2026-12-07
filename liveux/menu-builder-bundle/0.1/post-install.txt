@@ -1,0 +1,8 @@
+<bg=blue;fg=white>                                       </>
+<bg=blue;fg=white> What's next for LiveUX MenuBuilder?   </>
+<bg=blue;fg=white>                                       </>
+
+  * <fg=blue>Configure</> storage, skin & locales in <comment>config/packages/liveux_menu_builder.yaml</>
+  * <fg=blue>Render</> a menu in Twig: <comment>{{ liveux_menu('main') }}</>
+  * <fg=blue>Run</> diagnostics: <comment>php bin/console liveux:menu-builder:doctor</>
+  * <fg=blue>Read</> the docs: <comment>https://github.com/LiveUX/MenuBuilderBundle</>
