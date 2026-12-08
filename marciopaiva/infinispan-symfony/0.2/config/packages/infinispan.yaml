@@ -1,0 +1,14 @@
+infinispan:
+    servers: '%env(INFINISPAN_SERVERS)%'
+    username: '%env(INFINISPAN_USERNAME)%'
+    password: '%env(INFINISPAN_PASSWORD)%'
+
+    # The Infinispan caches the services use. Create the missing ones with
+    # `php bin/console infinispan:caches`.
+    # caches:
+    #     cache: symfony-cache
+    #     sessions: symfony-sessions
+    #     locks: symfony-locks
+
+# See https://github.com/marciopaiva/infinispan-symfony#configure for every
+# option, TLS included.

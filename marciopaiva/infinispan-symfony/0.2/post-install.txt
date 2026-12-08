@@ -1,0 +1,19 @@
+  * Set <fg=green>INFINISPAN_SERVERS</> and the credentials in <fg=green>.env.local</>.
+
+  * Create the caches the bundle uses:
+    <comment>php bin/console infinispan:caches</>
+
+  * To store the application cache and sessions in Infinispan, set in
+    <comment>config/packages/framework.yaml</>:
+
+    framework:
+        cache:
+            app: cache.adapter.infinispan
+        session:
+            handler_id: infinispan.session.handler
+
+  * Locks use Infinispan already: the bundle replaces the default
+    LockFactory. Set <comment>infinispan.lock.replace_default: false</> to keep
+    the local one.
+
+  * Read the documentation at <comment>https://github.com/marciopaiva/infinispan-symfony</>
