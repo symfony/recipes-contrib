@@ -1,0 +1,15 @@
+{
+    "bundles": {
+        "Infinispan\\Symfony\\InfinispanBundle": ["all"]
+    },
+    "copy-from-recipe": {
+        "config/": "%CONFIG_DIR%/"
+    },
+    "env": {
+        "#1": "Seed servers as host:port, separated by commas",
+        "INFINISPAN_SERVERS": "127.0.0.1:11222",
+        "#2": "Leave the username empty to connect without authentication",
+        "INFINISPAN_USERNAME": "",
+        "INFINISPAN_PASSWORD": ""
+    }
+}
