@@ -1,0 +1,10 @@
+  <fg=blue;options=bold>UX SDC</> <fg=blue>is installed. One step is left to you:</>
+    * Map the component namespace in <comment>composer.json</> and reload the autoloader:
+         <comment>"autoload": { "psr-4": { "App\\Component\\": "src_component/" } }</>
+         <comment>composer dump-autoload</>
+    * <comment>{{ render_component_assets() }}</> was added after <comment>{{ importmap() }}</> in
+      <comment>templates/base.html.twig</>. It belongs in <comment><head></>: if your layout calls
+      <comment>importmap()</> at the end of <comment><body></>, move both into <comment><head></>. If a warning
+      above says it could not be added, add it to the head yourself, after the import map.
+    * Create a component: <comment>php bin/console make:sdc-component Alert</>
+    * Docs: <comment>https://github.com/tito10047/ux-sdc</>
