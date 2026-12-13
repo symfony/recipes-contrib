@@ -1,0 +1,10 @@
+# Novora is intentionally inactive until the host has selected an approved model and fields.
+novora_user_center:
+    enabled: false
+    # user_class: App\Entity\User
+    # access_role: ROLE_USER_CENTER_ADMIN
+    # columns:
+    #     email:
+    #         label: Email
+    #         searchable: true
+    #         sortable: true

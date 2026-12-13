@@ -1,0 +1,6 @@
+<info>Novora UserCenter installed in inactive mode.</info>
+  Review config/packages/novora_user_center.yaml; select your real user model,
+  approved fields and dedicated role before setting enabled: true.
+  Review config/routes/novora_user_center.yaml before importing any routes.
+  Do not grant roles or enable optional modules automatically.
+  https://github.com/alkinbg/NovoraUserCenterBundle/blob/main/docs/wiki/Installation.md

@@ -1,0 +1,5 @@
+# Enable the package configuration first, then uncomment this import.
+# Choose an unused prefix inside the existing authenticated firewall.
+# novora_user_center:
+#     resource: '@NovoraUserCenterBundle/config/routes.php'
+#     prefix: /admin/user-center
