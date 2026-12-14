@@ -1,0 +1,14 @@
+{
+    "bundles": {
+        "Imamx95\\Bip\\BipBundle": ["all"]
+    },
+    "add-lines": [
+        {
+            "file": "templates/base.html.twig",
+            "position": "after_target",
+            "target": "{% block body %}{% endblock %}",
+            "warn_if_missing": true,
+            "content": "        {{ bip_toaster() }}"
+        }
+    ]
+}

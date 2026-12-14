@@ -1,0 +1,7 @@
+  * <fg=blue>{{ bip_toaster() }}</> was added to <fg=green>templates/base.html.twig</>:
+    your <fg=green>addFlash()</> messages are now shown as toasts.
+
+  * To change the position, durations, Mercure or security options,
+    create <fg=green>config/packages/bip.yaml</> with a <fg=green>bip</> key.
+
+  * Documentation: <comment>https://github.com/IMAMx39/bip</>
