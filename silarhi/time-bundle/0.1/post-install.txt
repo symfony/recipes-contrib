@@ -1,0 +1,2 @@
+  * Set the <comment>app_timezone</> of your app in <comment>%CONFIG_DIR%/packages/silarhi_time.yaml</>.
+  * Read the documentation at <comment>https://time-bundle.silarhi.dev/</>
