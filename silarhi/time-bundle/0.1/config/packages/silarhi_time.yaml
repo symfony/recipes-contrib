@@ -1,0 +1,9 @@
+silarhi_time:
+    # The zone of the rules of your app: its days, periods, deadlines and crons
+    app_timezone: 'UTC'
+    # formats:
+    #     seconds: { skeleton: 'ddMMyjjmmss' }
+    # Store and write the dates in UTC: turn these on together, with the migration of the stored dates
+    # set_php_timezone: true
+    # doctrine_utc_types: true
+    # serializer_utc: true
