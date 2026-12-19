@@ -1,0 +1,2 @@
+imports:
+    - { resource: "@BitExpertSyliusProductDocumentPlugin/config/config.yaml" }

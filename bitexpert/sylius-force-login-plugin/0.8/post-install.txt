@@ -1,0 +1,9 @@
+  <options=bold>One step is left:</>
+
+    1. Update your database schema:
+       <comment>bin/console doctrine:migrations:diff</>
+       <comment>bin/console doctrine:migrations:migrate</>
+
+  Then manage the whitelist rules in the admin: <comment>Configuration > Force Login</>.
+
+  <fg=blue>Documentation:</> https://github.com/bitExpert/sylius-force-login#installation

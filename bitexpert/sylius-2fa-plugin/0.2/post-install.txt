@@ -1,0 +1,26 @@
+  <options=bold>Three steps are left:</>
+
+    1. Add a <comment>two_factor</> section to the <comment>admin</> and <comment>shop</> firewalls in
+       <comment>%CONFIG_DIR%/packages/security.yaml</>. Until you do, no second factor is requested at login.
+
+       <comment>admin:</>
+           two_factor:
+               auth_form_path: bitexpert_sylius_2fa_admin_login
+               check_path: bitexpert_sylius_2fa_admin_login_check
+               multi_factor: false
+
+       <comment>shop:</>
+           two_factor:
+               auth_form_path: bitexpert_sylius_2fa_shop_login
+               check_path: bitexpert_sylius_2fa_shop_login_check
+               multi_factor: false
+
+    2. Let <comment>src/Entity/User/AdminUser.php</> and <comment>src/Entity/User/ShopUser.php</> implement
+       <comment>BitExpert\SyliusTwoFactorAuthPlugin\Entity\TwoFactorAuthInterface</> and use
+       <comment>BitExpert\SyliusTwoFactorAuthPlugin\Entity\TwoFactorAuthTrait</>.
+
+    3. Update your database schema:
+       <comment>bin/console doctrine:migrations:diff</>
+       <comment>bin/console doctrine:migrations:migrate</>
+
+  <fg=blue>Documentation:</> https://github.com/bitExpert/sylius-2fa#installation

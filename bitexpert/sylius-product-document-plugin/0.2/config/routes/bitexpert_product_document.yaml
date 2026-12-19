@@ -1,0 +1,5 @@
+bitexpert_product_document_admin:
+    resource: "@BitExpertSyliusProductDocumentPlugin/config/routes/admin.yaml"
+
+bitexpert_product_document_shop:
+    resource: "@BitExpertSyliusProductDocumentPlugin/config/routes/shop.yaml"
