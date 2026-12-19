@@ -1,0 +1,2 @@
+imports:
+    - { resource: "@BitExpertSyliusForceCustomerLoginPlugin/Resources/config/config.yml" }

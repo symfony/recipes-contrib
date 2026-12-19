@@ -1,0 +1,3 @@
+bitexpert_sylius_forcelogin:
+    resource: "@BitExpertSyliusForceCustomerLoginPlugin/Resources/config/admin_routing.yml"
+    prefix: /%sylius_admin.path_name%

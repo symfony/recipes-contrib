@@ -1,0 +1,12 @@
+  <options=bold>Two steps are left:</>
+
+    1. Let <comment>src/Entity/Product/Product.php</> implement
+       <comment>BitExpert\SyliusProductDocumentPlugin\Model\HasProductDocumentsInterface</>, use
+       <comment>BitExpert\SyliusProductDocumentPlugin\Entity\Trait\HasProductDocumentsTrait</> and call
+       <comment>$this->initializeProductDocumentsCollection()</> in its constructor.
+
+    2. Update your database schema:
+       <comment>bin/console doctrine:migrations:diff</>
+       <comment>bin/console doctrine:migrations:migrate</>
+
+  <fg=blue>Documentation:</> https://github.com/bitExpert/sylius-product-document-plugin#installation
