@@ -1,0 +1,6 @@
+  * Start the server with <info>php bin/console swoole:server:run</info>
+    and open <comment>http://localhost:9501</comment>
+
+  * With OpenSwoole, also run <info>composer require openswoole/core</info>
+
+  * Read the documentation at <comment>https://github.com/symfony-swoole/swoole-bundle#readme</comment>
