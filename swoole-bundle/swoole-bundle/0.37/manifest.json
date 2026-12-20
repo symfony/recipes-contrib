@@ -1,0 +1,17 @@
+{
+    "bundles": {
+        "SwooleBundle\\SwooleBundle\\Bridge\\Symfony\\Bundle\\SwooleBundle": ["all"]
+    },
+    "copy-from-recipe": {
+        "config/": "%CONFIG_DIR%/"
+    },
+    "add-lines": [
+        {
+            "file": "%BIN_DIR%/console",
+            "position": "after_target",
+            "target": "use Symfony\\Bundle\\FrameworkBundle\\Console\\Application;",
+            "content": "\n// The Swoole server runs from this script as a long-lived process serving many requests, and swoole-bundle\n// refuses to boot without being told so.\n$_SERVER['APP_RUNTIME_MODE'] = $_ENV['APP_RUNTIME_MODE'] = 'web=1&worker=1';",
+            "warn_if_missing": true
+        }
+    ]
+}
