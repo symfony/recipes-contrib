@@ -1,0 +1,4 @@
+siganushka_order:
+    order_class: App\Entity\Order
+    order_item_class: App\Entity\OrderItem
+    order_adjustment_class: App\Entity\OrderAdjustment

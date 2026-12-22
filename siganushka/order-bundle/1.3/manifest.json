@@ -1,0 +1,14 @@
+{
+    "bundles": {
+        "Siganushka\\OrderBundle\\SiganushkaOrderBundle": ["all"]
+    },
+    "copy-from-recipe": {
+        "config/": "%CONFIG_DIR%/",
+        "src/": "%SRC_DIR%/"
+    },
+    "post-install-output": [
+        "<info>Map the order item subject interface to your own entity in <comment>config/packages/doctrine.yaml</comment>:</info>",
+        "    doctrine:\n        orm:\n            resolve_target_entities:\n                Siganushka\\OrderBundle\\Model\\OrderItemSubjectInterface: App\\Entity\\ProductVariant",
+        "<info>Without this mapping Doctrine fails to load the order item metadata.</info>"
+    ]
+}
