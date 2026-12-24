@@ -1,0 +1,12 @@
+  <bg=blue;fg=white>              </>
+  <bg=blue;fg=white> What's next? </>
+  <bg=blue;fg=white>              </>
+
+  * <fg=blue>Clear</> the cache and <fg=blue>run</> the migrations:
+    <comment>bin/console cache:clear</>
+    <comment>bin/console doctrine:migrations:migrate</>
+
+  * <fg=blue>Add</> the assets of the editor and build them. The files to change are in
+    <comment>https://github.com/odiseoteam/sylius-theme-editor-plugin/blob/master/doc/installation.md</>
+
+  * <fg=blue>Open</> <comment>Store design > Theme editor</> in the admin.

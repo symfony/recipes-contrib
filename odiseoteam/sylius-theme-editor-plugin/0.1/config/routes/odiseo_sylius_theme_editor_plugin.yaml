@@ -1,0 +1,9 @@
+odiseo_sylius_theme_editor_shop:
+    resource: "@OdiseoSyliusThemeEditorPlugin/config/routes/shop.yaml"
+    prefix: '/{_locale}'
+    requirements:
+        _locale: ^[A-Za-z]{2,4}(_([A-Za-z]{4}|[0-9]{3}))?(_([A-Za-z]{2}|[0-9]{3}))?$
+
+odiseo_sylius_theme_editor_admin:
+    resource: "@OdiseoSyliusThemeEditorPlugin/config/routes/admin.yaml"
+    prefix: '/%sylius_admin.path_name%'
