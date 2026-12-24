@@ -1,0 +1,8 @@
+{
+    "bundles": {
+        "Odiseo\\SyliusThemeEditorPlugin\\OdiseoSyliusThemeEditorPlugin": ["all"]
+    },
+    "copy-from-recipe": {
+        "config/": "%CONFIG_DIR%/"
+    }
+}
