@@ -1,0 +1,8 @@
+# Uncomment to enable RSS/Atom feeds: https://core-bundle.leapt.dev/rss_feeds/
+#leapt_core_feed:
+#    resource: '@LeaptCoreBundle/config/routing_feed.php'
+#    prefix: /feed
+
+# Uncomment to enable sitemaps: https://core-bundle.leapt.dev/sitemaps/
+#leapt_core_sitemap:
+#    resource: '@LeaptCoreBundle/config/routing_sitemap.php'

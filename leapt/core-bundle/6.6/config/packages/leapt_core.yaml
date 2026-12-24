@@ -1,0 +1,10 @@
+# Read the documentation: https://core-bundle.leapt.dev/configuration_reference/
+leapt_core:
+    upload_dir: '%kernel.project_dir%/public'
+
+    # Use the Bootstrap 5 themes
+    #datalist:
+    #    themes:
+    #        - '@LeaptCore/Datalist/datalist_bootstrap5_grid_layout.html.twig'
+    #paginator:
+    #    template: '@LeaptCore/Paginator/paginator_bootstrap5_layout.html.twig'
