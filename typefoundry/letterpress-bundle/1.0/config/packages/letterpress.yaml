@@ -1,0 +1,11 @@
+letterpress:
+    # The Twig extensions of the application available in the emails
+    twig_extensions:
+        - twig.extension.routing # url(), path()
+        # - twig.extension.trans # |trans, needs symfony/translation
+
+    # The look of the emails, a CSS file
+    # themes:
+    #     app:
+    #         default: true
+    #         css: '%kernel.project_dir%/templates/emails/themes/app.css'
