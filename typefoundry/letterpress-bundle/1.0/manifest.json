@@ -1,0 +1,8 @@
+{
+    "bundles": {
+        "Typefoundry\\LetterpressBundle\\LetterpressBundle": ["all"]
+    },
+    "copy-from-recipe": {
+        "config/": "%CONFIG_DIR%/"
+    }
+}
