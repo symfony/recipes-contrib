@@ -1,0 +1,16 @@
+{
+    "bundles": {
+        "TalesFromADev\\ShadcnBundle\\TalesFromADevShadcnBundle": ["all"]
+    },
+    "copy-from-recipe": {
+        "config/": "%CONFIG_DIR%/"
+    },
+    "add-lines": [
+        {
+            "file": "assets/styles/app.css",
+            "content": "@source \"../../vendor/tales-from-a-dev/shadcn-bundle/templates/**/*.html.twig\";\n",
+            "position": "bottom",
+            "warn_if_missing": true
+        }
+    ]
+}
