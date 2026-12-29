@@ -1,0 +1,3 @@
+jmonitor:
+    resource: '@JmonitorBundle/config/routes.php'
+    prefix: /jmonitor
