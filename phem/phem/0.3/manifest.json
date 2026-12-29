@@ -6,6 +6,15 @@
         ".symfony.local.yaml": ".symfony.local.yaml",
         "src/": "%SRC_DIR%/"
     },
+    "add-lines": [
+        {
+            "file": ".symfony.local.yaml",
+            "content": "    # Compiles the .phem files, and compiles them again when you save them.\n    phemc:\n        cmd: ['vendor/bin/phemc', 'watch', 'src']",
+            "position": "after_target",
+            "target": "workers:",
+            "warn_if_missing": true
+        }
+    ],
     "post-install-output": [
         "  * Start the web server: <comment>symfony serve</>",
         "    It also runs <comment>vendor/bin/phemc watch src</>, which compiles the <comment>.phem</> files when you save them",
